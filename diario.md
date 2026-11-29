@@ -1,1 +1,5 @@
-Diario 29/11 - Hoje estudei um pouco mais sobre pensamento computacionar, abstração, reconhecimento de padróes, softaware e hardware, como todos estão presente na nossa vida. Aprendi, sobre o decomposição de forma mais clara, abstrair problemas reais e dar relevância somente aos mais importantes. Travei mais com a parte de atualizar meu repositorio e fazer o diario, para que possa melhor acompanhar meus estudos. Amanhã darei contiuidade ao curso, e a aula 02, que estou realizando, e voltar a introdução de algoritimos, para melhor internalizar.
+## Diario 29/11
+- Estudei: pensamento computacional, abstração, padróes
+- Aprendi: decomposição de problemas e abstração
+- Travei em: atualizar meu repositório e fazer o diario. 
+- Amanhã: aula 02 dando inico a algoritimos

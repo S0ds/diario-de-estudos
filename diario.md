@@ -7,3 +7,7 @@
 - Participei: "o que faz diferença em uma avaliação técnica, com Patrícia Silva, Tech Lead e Full Stack Engineer."
 - Estudei: algoritmos, pouco de framework.
 - Amanhã: aula 03 resolvendo problemas com algoritmos
+## Diario 02/12
+- Estudei: algoritmos.
+- Aprendi: resolução de problemas com algoritmos.
+- Travei em: realizar uma função para colocar leite em algoritimo de café coado.

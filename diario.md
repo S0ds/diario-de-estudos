@@ -11,3 +11,7 @@
 - Estudei: algoritmos.
 - Aprendi: resolução de problemas com algoritmos.
 - Travei em: realizar uma função para colocar leite em algoritimo de café coado.
+## Diario 03/12
+- Estudei: condicionais, loops, pseudocódigo
+- Aprendi: fluxograma, prática de algoritmos utilizando exemplos do cotidiano.
+- Amanhã: aula 04 variáveis e operações

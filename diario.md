@@ -15,3 +15,8 @@
 - Estudei: condicionais, loops, pseudocódigo
 - Aprendi: fluxograma, prática de algoritmos utilizando exemplos do cotidiano.
 - Amanhã: aula 04 variáveis e operações
+## Diario 07/12
+- Estudei: variavéis, operacões, IF, ELSE, OR, NOT, TRUE, FALSE.
+- Aprendi: processameto de algoritmo, ciclo de desenvolvimento.
+- Montei: verificaçao de meia entrada para bilheteria baseado em idade, e carteirinha de estudante.
+- Amanhã: Desafio: Calculando valor da entrega

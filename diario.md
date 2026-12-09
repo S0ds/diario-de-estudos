@@ -19,4 +19,9 @@
 - Estudei: variavéis, operacões, IF, ELSE, OR, NOT, TRUE, FALSE.
 - Aprendi: processameto de algoritmo, ciclo de desenvolvimento.
 - Montei: verificaçao de meia entrada para bilheteria baseado em idade, e carteirinha de estudante.
-- Amanhã: Desafio: Calculando valor da entrega
+- Amanhã: Desafio: Calculando valor da entrega.
+## Diario 08/12
+- Estudei: funções, input, def, return.
+- Aprendi: arquitetura de Von Neuman, UCP, ALU, função do programador
+- Montei: função para conversáo de moeda de R$ para US$, utilizando input via terminal. Algoritmo para calcular valor de entrega.
+- Amanhá: aula 05 mundo da programação

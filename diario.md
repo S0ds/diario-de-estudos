@@ -25,3 +25,7 @@
 - Aprendi: arquitetura de Von Neuman, UCP, ALU, função do programador
 - Montei: função para conversáo de moeda de R$ para US$, utilizando input via terminal. Algoritmo para calcular valor de entrega.
 - Amanhá: aula 05 mundo da programação
+## Diario 09/12
+- Estudei: linguagens de programação, linguagem de alto e baixo nível, como o computador entende e executa progrmas
+- Aprendi: como realmente construir códigos, IDEs, Hello World dentro do powershell.
+- Amanhã: Desafio: Simulador de pedidos em uma cafeteria
